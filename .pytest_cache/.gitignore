@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+
+# Pytest cache
+.pytest_cache/
+report.html
+
+# IDE stuff
+.vscode/
+.idea/
+*.iml

@@ -1,0 +1,8 @@
+[
+  "tests/test_users_api.py::test_create_user_success",
+  "tests/test_users_api.py::test_delete_user_success",
+  "tests/test_users_api.py::test_get_single_user[2-200]",
+  "tests/test_users_api.py::test_get_single_user[23-404]",
+  "tests/test_users_api.py::test_get_users_list_success",
+  "tests/test_users_api.py::test_update_user_success"
+]
